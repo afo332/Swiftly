@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 final class ProgressStore: ObservableObject {
     @Published private(set) var completedIDs: Set<String>
